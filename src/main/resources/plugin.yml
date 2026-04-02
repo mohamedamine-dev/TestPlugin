@@ -1,0 +1,11 @@
+name: TestPlugin
+description: $description
+version: '$version'
+
+main: me.aminddev.testPlugin.TestPlugin
+paperPluginLoader: me.aminddev.testPlugin.TestPluginLoader
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ AmineDev ]
+website: premana.ma
